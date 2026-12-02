@@ -37,22 +37,22 @@ Total: **180,002** lines of code across **88** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 217 · **Forks**: 24 · **Open issues**: 31 · **Contributors**: 8
+- **Stars**: 217 · **Forks**: 24 · **Open issues**: 32 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 10 · **Open PRs**: 0 · **Closed issues**: 30 · **Open issues**: 1 · **Commits**: 251
+- **Releases**: 63 · **Merged PRs**: 10 · **Open PRs**: 0 · **Closed issues**: 31 · **Open issues**: 1 · **Commits**: 251
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 9 | 0 | 0 | 0 | 1 | 88 |
-| last60d | 2026-10-02 | 10 | 0 | 0 | 0 | 1 | 89 |
-| 90d | 2026-09-02 | 10 | 0 | 0 | 0 | 1 | 89 |
-| last180d | 2026-06-04 | 17 | 2 | 0 | 4 | 1 | 106 |
-| 360d | 2025-12-06 | 37 | 3 | 0 | 10 | 1 | 195 |
-| last720d | 2024-12-11 | 43 | 3 | 0 | 13 | 1 | 206 |
+| 30d | 2026-11-02 | 9 | 0 | 0 | 1 | 1 | 88 |
+| last60d | 2026-10-03 | 10 | 0 | 0 | 1 | 1 | 89 |
+| 90d | 2026-09-03 | 10 | 0 | 0 | 1 | 1 | 89 |
+| last180d | 2026-06-05 | 17 | 2 | 0 | 5 | 1 | 106 |
+| 360d | 2025-12-07 | 37 | 3 | 0 | 11 | 1 | 195 |
+| last720d | 2024-12-12 | 43 | 3 | 0 | 14 | 1 | 206 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for iSMC lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:13:12Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:23:16Z._
