@@ -14,12 +14,12 @@ x install iSMC
 
 ## Code insight
 
-Total: **180,002** lines of code across **88** files in the top 5 languages.
+Total: **181,084** lines of code across **91** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 168,440 | 0 | 0 | 22 |
-| Go | 11,152 | 2,449 | 2,179 | 63 |
+| Go | 12,234 | 2,682 | 2,500 | 66 |
 | C | 212 | 101 | 62 | 1 |
 | CHeader | 92 | 21 | 19 | 1 |
 | Yaml | 63 | 0 | 12 | 1 |
@@ -31,8 +31,8 @@ Total: **180,002** lines of code across **88** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.18.8` (2026-11-22)
-- **Last commit**: 2026-11-22
+- **Latest**: `v0.19.0` (2026-12-04)
+- **Last commit**: 2026-12-04
 - **Assets in release**: 2
 
 ## Popularity
@@ -41,25 +41,25 @@ Total: **180,002** lines of code across **88** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 10 · **Open PRs**: 0 · **Closed issues**: 31 · **Open issues**: 1 · **Commits**: 251
+- **Releases**: 64 · **Merged PRs**: 10 · **Open PRs**: 0 · **Closed issues**: 31 · **Open issues**: 1 · **Commits**: 253
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 9 | 0 | 0 | 1 | 1 | 88 |
-| last60d | 2026-10-05 | 10 | 0 | 0 | 1 | 1 | 89 |
-| 90d | 2026-09-05 | 10 | 0 | 0 | 1 | 1 | 89 |
-| last180d | 2026-06-07 | 17 | 2 | 0 | 5 | 1 | 106 |
-| 360d | 2025-12-09 | 37 | 3 | 0 | 11 | 1 | 195 |
-| last720d | 2024-12-14 | 42 | 3 | 0 | 14 | 1 | 205 |
+| 30d | 2026-11-05 | 10 | 0 | 0 | 1 | 1 | 90 |
+| last60d | 2026-10-06 | 11 | 0 | 0 | 1 | 1 | 91 |
+| 90d | 2026-09-06 | 11 | 0 | 0 | 1 | 1 | 91 |
+| last180d | 2026-06-08 | 17 | 2 | 0 | 5 | 1 | 108 |
+| 360d | 2025-12-10 | 37 | 3 | 0 | 11 | 1 | 197 |
+| last720d | 2024-12-15 | 43 | 3 | 0 | 14 | 1 | 207 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/dkorunic/iSMC/releases/download/v0.18.8/checksums.txt) | 89 B | `other` |
-| [iSMC_Darwin_all.tar.gz](https://github.com/dkorunic/iSMC/releases/download/v0.18.8/iSMC_Darwin_all.tar.gz) | 5.2 MiB | `native/darwin/x64` |
+| [checksums.txt](https://github.com/dkorunic/iSMC/releases/download/v0.19.0/checksums.txt) | 89 B | `other` |
+| [iSMC_Darwin_all.tar.gz](https://github.com/dkorunic/iSMC/releases/download/v0.19.0/iSMC_Darwin_all.tar.gz) | 5.4 MiB | `native/darwin/x64` |
 
 ## Improve this data
 
@@ -70,4 +70,4 @@ Install metadata for iSMC lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:49:27Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:18:12Z._
