@@ -47,12 +47,12 @@ Total: **181,084** lines of code across **91** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 10 | 0 | 0 | 1 | 1 | 90 |
-| last60d | 2026-10-09 | 11 | 0 | 0 | 1 | 1 | 91 |
-| 90d | 2026-09-09 | 11 | 0 | 0 | 1 | 1 | 92 |
-| last180d | 2026-06-11 | 17 | 2 | 0 | 5 | 1 | 109 |
-| 360d | 2025-12-13 | 37 | 3 | 0 | 11 | 1 | 198 |
-| last720d | 2024-12-18 | 43 | 3 | 0 | 14 | 1 | 208 |
+| 30d | 2026-11-09 | 10 | 0 | 0 | 1 | 1 | 90 |
+| last60d | 2026-10-10 | 11 | 0 | 0 | 1 | 1 | 91 |
+| 90d | 2026-09-10 | 11 | 0 | 0 | 1 | 1 | 92 |
+| last180d | 2026-06-12 | 17 | 2 | 0 | 5 | 1 | 109 |
+| 360d | 2025-12-14 | 37 | 3 | 0 | 11 | 1 | 198 |
+| last720d | 2024-12-19 | 43 | 3 | 0 | 14 | 1 | 208 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for iSMC lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:53:51Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:31:22Z._
